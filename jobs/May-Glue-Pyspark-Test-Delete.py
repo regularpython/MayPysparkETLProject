@@ -21,7 +21,7 @@ df = spark.read \
 # Tranformation
 df = df.select('manufacturer', 'model', 'body_type')
 #
-
+print("Hello World!")
 # Load the Data
 df.write \
     .mode("overwrite") \
